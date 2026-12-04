@@ -1,4 +1,4 @@
-const C = 'mom-v10';
+const C = 'mom-v11';
 const SHELL = ['./', './index.html'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(C).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
